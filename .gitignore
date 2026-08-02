@@ -12,19 +12,19 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Logs and temporary files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors and IDEs
+# IDE/Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Build artifacts
+# Build/dist files
 dist/
 build/
-target/
 *.egg-info/
 
 # Coverage reports
@@ -32,7 +32,7 @@ target/
 coverage/
 htmlcov/
 
-# Testing
-.pytest_cache/
-.mypy_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
